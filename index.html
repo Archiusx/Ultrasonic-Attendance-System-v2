@@ -11,12 +11,43 @@
 <style>
 /* ===== SECTION 2: CSS — Google-style look (colours, cards, buttons, tabs, animations) ===== */
 /* 2.1 Theme colours (light + automatic dark mode) */
-:root{--bg:#f8f9fa;--card:#fff;--tx:#202124;--mu:#5f6368;--pr:#1a73e8;--ok:#188038;--er:#d93025;--bd:#dadce0;--tn:#e8f0fe;--f:"Google Sans",Roboto,system-ui,sans-serif}
-@media(prefers-color-scheme:dark){:root{--bg:#202124;--card:#2d2e31;--tx:#e8eaed;--mu:#9aa0a6;--bd:#3c4043;--tn:#2b3a55;--pr:#8ab4f8}}
+:root{
+ --bg:#f8f9fa;
+ --card:#fff;
+ --tx:#202124;
+ --mu:#5f6368;
+ --pr:#1a73e8;
+ --ok:#188038;
+ --er:#d93025;
+ --bd:#dadce0;
+ --tn:#e8f0fe;
+ --f:"Google Sans",Roboto,system-ui,sans-serif
+}
+@media(prefers-color-scheme:dark){
+ :root{
+  --bg:#202124;
+  --card:#2d2e31;
+  --tx:#e8eaed;
+  --mu:#9aa0a6;
+  --bd:#3c4043;
+  --tn:#2b3a55;
+  --pr:#8ab4f8
+ }}
 /* 2.2 Page, header bar, tabs, cards */
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;font-family:var(--f);background:var(--bg);color:var(--tx)}
-.w{max-width:560px;margin:0 auto;padding:0 14px 40px}
+*{
+ box-sizing:border-box;
+ -webkit-tap-highlight-color:transparent
+}
+body{
+ margin:0;font-family:var(--f);
+ background:var(--bg);
+ color:var(--tx)
+}
+.w{
+ max-width:560px;
+ margin:0 auto;
+ padding:0 14px 40px
+}
 .bar{display:flex;align-items:center;gap:12px;padding:14px 2px 10px}.bar img{width:40px;height:40px;border-radius:10px}.bar h1{font-size:20px;font-weight:500;margin:0}
 .sub,small{color:var(--mu)}.sub{font-size:12.5px}.hide{display:none!important}
 .tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--tn);padding:4px;border-radius:999px;position:sticky;top:6px;z-index:5;box-shadow:0 1px 3px rgba(60,64,67,.25)}
