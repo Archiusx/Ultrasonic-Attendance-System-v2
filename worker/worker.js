@@ -6,7 +6,7 @@ import {
 import { jwtVerify, createRemoteJWKSet, SignJWT, importPKCS8 } from "jose";
 
 const PROJECT = "ultrasonic-attendence-system";
-const RP_ID = `${PROJECT}.web.app`;
+const RP_ID = "ultrasonic-attendance-system-v2.vercel.app";
 const ORIGIN = `https://${RP_ID}`;
 const DOCS = `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents`;
 const KEYS = createRemoteJWKSet(new URL(
