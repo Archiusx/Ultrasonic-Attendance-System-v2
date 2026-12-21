@@ -1,0 +1,1 @@
+{ "type": "module", "dependencies": { "@simplewebauthn/server": "11.0.0", "jose": "5.9.6" } }
